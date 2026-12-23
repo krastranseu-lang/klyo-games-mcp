@@ -1,4 +1,6 @@
 <h1 align="center">Klyo Games MCP</h1>
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-krastranseu-lang-klyo-games-mcp-5f0e1e94/badge.svg)](https://www.tensorblock.co/mcp/servers/github-krastranseu-lang-klyo-games-mcp-5f0e1e94)
+
 <p align="center"><strong>Connect an AI assistant to your browser-game publishing workflow.</strong></p>
 <p align="center">Inspect files · Prepare changes · Diagnose errors · Review releases</p>
 <p align="center">
